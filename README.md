@@ -1,57 +1,76 @@
 # Pocket for Grist
 
-Mit **Pocket for Grist** kannst du Grist-Datensätze auf dem iPhone und iPad finden, bearbeiten und neu erfassen. Die App verbindet sich mit Grist Cloud oder deinem eigenen Grist-Server.
+**Browse, edit, and add Grist records on iPhone and iPad.**
 
-[Im App Store laden](https://apps.apple.com/de/app/pocket-for-grist/id6832576469) · [English](#english)
+Pocket for Grist connects to Grist Cloud or your own Grist server. Use it to look up a customer on your phone, record an inspection on site, or work through a table on your iPad.
 
-Ab iOS 26 oder iPadOS 26 · Deutsch und Englisch · Kostenlos mit optionalem Pro-Abo
+**[Download on the App Store][app-store]** · [Try the demo](#try-the-demo) · [Deutsch](#deutsch)
 
-## Ein Blick in die App
+Requires iOS 26 or iPadOS 26 or later. Available in English and German.
 
-<p>
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/3a/e6/bb3ae6ba-a01d-1e4b-a9eb-29f211682734/02-02-2-records.png/460x998bb.webp" alt="iPhone mit durchsuchbarer Kundenliste" width="175">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/eb/fa/efebfa80-f906-9cc6-5f81-8ce9c51e366a/04-04-4-editor.png/460x998bb.webp" alt="iPhone mit Formular zum Bearbeiten eines Kundendatensatzes" width="175">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/53/ff/9c53ff86-04fc-c384-b39c-3b8ae9a7eba2/03-04-7-table.png/643x857bb.webp" alt="iPad mit Kundentabelle und Datensatzdetails" width="285">
-</p>
+## iPhone
 
-## Demo ausprobieren
+| Browse documents | Find a record | Edit a record |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/iphone-documents.webp" width="200" alt="iPhone displaying the Maintenance and Customers demo documents and their tables"> | <img src="docs/screenshots/iphone-records.webp" width="200" alt="iPhone displaying a customer list with locations, categories, and a search field"> | <img src="docs/screenshots/iphone-editor.webp" width="200" alt="iPhone form for editing a customer's name, location, category, revenue, and last contact"> |
+| Jump from a document to the table you need. | Search a table and open a matching row. | Update dates, amounts, and other fields in a form. |
 
-Öffne **Mit Grist verbinden**, wähle **Eigener Server** und gib sowohl als Server-Adresse als auch als API-Key `demo` ein. Tippe auf **Verbinden**. Du kannst direkt mit Beispieldaten loslegen, ganz ohne Grist-Konto.
+## iPad
 
-## Eigene Daten verbinden
+**Table view.** Scan several columns at once and switch tables from the sidebar.
 
-1. Melde dich im Browser bei Grist an. Öffne über dein Profilbild die Kontoeinstellungen und erstelle im Bereich **Developer** einen API-Key. [Anleitung von Grist](https://support.getgrist.com/rest-api/#api-keys)
-2. Wähle in der App **Mit Grist verbinden** und dann **Grist Cloud** oder **Eigener Server**. Für einen eigenen Server gibst du zusätzlich die Server-Adresse ein.
-3. Füge den API-Key ein und tippe auf **Verbinden**. Die App übernimmt deine Grist-Zugriffsrechte. Dokumente mit Leserechten kannst du ansehen.
+<img src="docs/screenshots/ipad-table.webp" width="710" alt="Landscape iPad with a document sidebar and a customer table showing names, locations, categories, and revenue">
 
-Der API-Key bleibt im Schlüsselbund deines Geräts. Du kannst die App zusätzlich mit Face ID oder Gerätecode sperren. [Datenschutz](https://entner.org/privacy-policy/)
+| Record details | Edit alongside your table |
+| :---: | :---: |
+| <img src="docs/screenshots/ipad-detail.webp" width="350" alt="Landscape iPad showing the document sidebar, customer list, and selected record side by side"> | <img src="docs/screenshots/ipad-editor.webp" width="350" alt="Landscape iPad with a customer edit form over the list and record detail"> |
+| Keep the list in view as you open individual records and explore their links. | Save changes from the editor and return to the same record. |
 
-## Kostenlos und Pro
+The screenshots show the built-in demo with the app set to German.
 
-| Kostenlos | Pro |
-| --- | --- |
-| Dokumente einer Verbindung durchsuchen, sortieren und filtern | Mehrere Verbindungen einrichten und alle Dokumente mit Schreibrechten bearbeiten |
-| In einem ausgewählten Dokument Datensätze anlegen und bearbeiten | Dokumente offline bearbeiten und Änderungen später synchronisieren |
-| Favoriten und CSV-Export nutzen | Ansichten speichern, mehrere Datensätze auf einmal bearbeiten und die Kamera für Fotos, Dokumente, Text und Barcodes verwenden |
+## Try the demo
 
-Pro gibt es als Monats- oder Jahresabo. Die aktuellen Preise und dein verfügbares Testangebot siehst du beim Abschluss in der App. [App Store](https://apps.apple.com/de/app/pocket-for-grist/id6832576469)
+1. Open the app and tap **Connect to Grist**.
+2. Select **Self-Hosted** and enter `demo` in both the **Server Address** and **API Key** fields.
+3. Tap **Connect**. You can experiment with the sample records without a Grist account.
 
-## Hilfe und Feedback
+## Connect your Grist account
 
-Ich freue mich über Fehlerberichte und Funktionswünsche. Bei einem Fehler helfen mir die App-Version, dein Gerätemodell und die Schritte bis zum Problem. Halte API-Keys und vertrauliche Tabellendaten aus öffentlichen Meldungen heraus. [GitHub Issues](https://github.com/entttom/pocket-for-grist-public/issues)
+1. Sign in to Grist in your browser. Open your account settings and create an API key in the **Developer** section. [Grist's API key guide][api-guide]
+2. In the app, tap **Connect to Grist**, then choose **Grist Cloud** or **Self-Hosted**. Enter the server address if you host Grist yourself.
+3. Paste your API key and tap **Connect**. Your existing Grist permissions determine which records you can edit.
+
+The app stores your API key in your device’s Keychain. You can turn on an app lock with Face ID or your device passcode. [Privacy policy][privacy]
+
+## Free and Pro
+
+| | Free | Pro |
+| --- | --- | --- |
+| Grist connections | One | Multiple |
+| Create and edit records | One selected document | Every document you have permission to edit |
+| Search, sort, filter, favorites, and CSV export | Included | Included |
+| Offline documents | | Pin documents, edit offline, and sync changes when you reconnect |
+
+Pro also adds saved views, bulk editing, photo uploads from the camera, and document, text, QR code, and barcode scanning. Monthly and yearly subscriptions are available in the app. [See the App Store listing][app-store]
+
+## Help and feedback
+
+I welcome bug reports and feature requests. If something goes wrong, include your app version, device model, and the steps to reproduce it. Keep API keys and private data out of public reports. [Open GitHub Issues][issues]
 
 ---
 
-## English
+## Deutsch
 
-**Pocket for Grist** lets you find, edit, and add Grist records on iPhone and iPad. It works with Grist Cloud and self-hosted Grist. Requires iOS 26 or iPadOS 26 or later. [Download on the App Store](https://apps.apple.com/us/app/pocket-for-grist/id6832576469)
+Pocket for Grist bringt deine Grist-Dokumente aufs iPhone und iPad. Du kannst Datensätze suchen, bearbeiten und neu erfassen, in Grist Cloud oder auf deinem eigenen Server. [Im App Store laden][app-store]
 
-**Try the demo.** Tap **Connect to Grist**, choose **Self-Hosted**, enter `demo` for both the server address and API key, then tap **Connect**. You can explore sample data without a Grist account.
-
-**Connect your own data.** Create an API key in the **Developer** section of your Grist account settings. In the app, choose **Grist Cloud** or **Self-Hosted**, enter your server address if self-hosting, and paste the key. Pocket for Grist respects your existing permissions and stores the key in your device’s Keychain. [Grist API key guide](https://support.getgrist.com/rest-api/#api-keys) · [Privacy policy](https://entner.org/privacy-policy/)
-
-**Free** lets you browse documents on one connection and add or edit records in one document. **Pro** adds multiple connections, editing across all documents you have write access to, offline editing and sync, saved views, bulk editing, and camera capture and scanning. Monthly and yearly subscriptions are available in the app.
-
-**Help and feedback.** I welcome bug reports and feature requests. For bugs, include your app version, device model, and the steps to reproduce the issue. Keep API keys and private table data out of public reports. [GitHub Issues](https://github.com/entttom/pocket-for-grist-public/issues)
+- **Demo ausprobieren.** Tippe auf **Mit Grist verbinden** und wähle **Eigener Server**. Gib als Server-Adresse und API-Key jeweils `demo` ein und tippe auf **Verbinden**.
+- **Eigene Daten verbinden.** Erstelle in den Grist-Kontoeinstellungen unter **Developer** einen API-Key. Wähle in der App **Grist Cloud** oder **Eigener Server** und füge den Schlüssel ein. Beim eigenen Server gibst du zusätzlich die Adresse ein. [Anleitung von Grist][api-guide]
+- **Kostenlos und Pro.** Kostenlos kannst du die Dokumente einer Verbindung durchsuchen und ein ausgewähltes Dokument bearbeiten. Pro schaltet mehrere Verbindungen, Bearbeitung aller Dokumente mit Schreibrechten und Offline-Synchronisierung frei.
+- **Hilfe.** Fehlerberichte und Funktionswünsche sind auch auf Deutsch willkommen. [GitHub Issues][issues]
 
 Pocket for Grist is an independent app. Grist is a trademark of Grist Labs, Inc.
+
+[app-store]: https://apps.apple.com/de/app/pocket-for-grist/id6832576469
+[api-guide]: https://support.getgrist.com/rest-api/#api-keys
+[issues]: https://github.com/entttom/pocket-for-grist-public/issues
+[privacy]: https://entner.org/privacy-policy/
